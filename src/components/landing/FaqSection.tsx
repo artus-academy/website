@@ -13,6 +13,7 @@ import { Button } from "@/components/ui/button";
 import { HelpCircle, MessageCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { contactInfo } from "@/data/contact";
+import Link from "next/link";
 
 export default function FAQSection({ className }: { className?: string }) {
   return (
@@ -20,7 +21,7 @@ export default function FAQSection({ className }: { className?: string }) {
       id="faq"
       className={cn(
         "relative flex justify-center px-4 py-12 md:py-16 bg-linear-to-b to-muted/20 from-background overflow-x-hidden",
-        className
+        className,
       )}
     >
       <div className="absolute inset-0 z-0">
@@ -129,16 +130,16 @@ export default function FAQSection({ className }: { className?: string }) {
           </div>
           <div className="flex gap-2">
             <Button variant="secondary" size="sm" asChild>
-              <a
+              <Link
                 href={`https://wa.me/${contactInfo.phone.number}`}
                 target="_blank"
                 rel="noreferrer"
               >
                 <MessageCircle className="mr-2 h-4 w-4" /> Chat on WhatsApp
-              </a>
+              </Link>
             </Button>
             <Button size="sm" asChild>
-              <a href={`mailto:${contactInfo.email}`}>Email Us</a>
+              <Link href={`mailto:${contactInfo.email}`}>Email Us</Link>
             </Button>
           </div>
         </motion.div>

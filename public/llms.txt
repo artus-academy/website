@@ -22,6 +22,7 @@
 - [All Courses](https://artusacademy.com/courses): Course listings and options.
 - [Blogs](https://artusacademy.com/blogs): Technical and marketing articles.
 - [Interactive React Examples](https://artusacademy.com/examples): Hands-on React code examples, hooks, state management, and side effects.
+- [Profile & Quick Links](https://artusacademy.com/profile): Bio link hub with latest code examples, course cards, and social media channels.
 - [Careers](https://in.indeed.com/cmp/Papemi-Techologies-LLP/jobs): Job opportunities at Papemi Technologies / ArtUs Academy on Indeed.
 - [Contact Us](https://artusacademy.com/contact): Inquiries and support details.
 - [Full LLM Index](/llms-full.txt): Detailed syllabus, mentors, and FAQs for LLMs.

@@ -1,16 +1,22 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 
 export default function SiteLoader() {
   const [loading, setLoading] = useState(true);
+  const pathname = usePathname();
+
+  const isMinimal = pathname === "/profile";
 
   useEffect(() => {
     const timeout = setTimeout(() => setLoading(false), 700); // smooth fade
     return () => clearTimeout(timeout);
   }, []);
+
+  if (isMinimal) return null;
 
   return (
     <div

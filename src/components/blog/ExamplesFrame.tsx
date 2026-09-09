@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Button } from "../ui/button";
 import Link from "next/link";
 import { RefreshCcw } from "lucide-react";
+import { env } from "@/lib/env";
 
 export function ExamplesFrame({ url, id }: { url: string; id?: string }) {
   const [refresh, setRefresh] = useState(0);
@@ -30,12 +31,8 @@ export function ExamplesFrame({ url, id }: { url: string; id?: string }) {
         ></iframe>
       </div>
       <div className="w-full text-center ">
-        <Link
-          className="text-sm font-light text-muted-foreground"
-          rel="noreferrer noopener"
-          target="_blank"
-          href={url}
-        >
+        <Link className="text-sm font-light text-muted-foreground" href={url}>
+          {process.env.NEXT_PUBLIC_SITE_URL}
           {url}
         </Link>
       </div>

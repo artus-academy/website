@@ -115,7 +115,7 @@ const links: Link[] = [
   },
 ];
 
-import { useSearchParams } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 
 export const raleway = Raleway({
   subsets: ["latin"],
@@ -125,8 +125,9 @@ export const raleway = Raleway({
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
   const searchParams = useSearchParams();
-  const isMinimal = searchParams.get("mode") === "minimal";
+  const isMinimal = searchParams.get("mode") === "minimal" || pathname === "/profile";
 
   if (isMinimal) return null;
 

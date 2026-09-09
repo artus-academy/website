@@ -33,7 +33,7 @@ export const examples: Example[] = [
   {
     slug: "use-effect-timer",
     path: "03-use-effect-timer",
-    title: "useEffect: Timer",
+    title: "useEffect Timer",
     description:
       "Timer component demonstrating interval setup and cleanup with useEffect.",
     Icon: Clock,

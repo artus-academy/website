@@ -101,7 +101,9 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <SiteLoader />
+          <Suspense fallback={null}>
+            <SiteLoader />
+          </Suspense>
           <Toaster position="top-center" richColors />
           <Suspense fallback={null}>
             <Navbar />
