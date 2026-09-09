@@ -25,7 +25,7 @@ export default async function CodeBlock({ children, ...props }: any) {
     lang,
     themes: {
       light: "github-light",
-      dark: "one-dark-pro",
+      dark: "github-dark",
     },
     defaultColor: false,
   });

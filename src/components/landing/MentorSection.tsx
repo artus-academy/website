@@ -64,7 +64,7 @@ export default function MentorSection() {
             key={index}
             className={cn(
               "grid items-stretch gap-6 md:grid-cols-5",
-              index % 2 === 1 && "md:grid-flow-dense"
+              index % 2 === 1 && "md:grid-flow-dense",
             )}
           >
             {/* Image */}
@@ -75,13 +75,14 @@ export default function MentorSection() {
               viewport={{ once: true }}
               className={cn(
                 "relative md:col-span-2 flex items-center justify-center min-h-96",
-                index % 2 === 1 ? "md:col-start-4" : ""
+                index % 2 === 1 ? "md:col-start-4" : "",
               )}
             >
               <Image
                 src={mentor.image}
                 alt={mentor.name}
                 fill
+                sizes="600px"
                 className="object-contain"
                 priority
               />

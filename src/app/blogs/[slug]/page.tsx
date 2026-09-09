@@ -146,7 +146,7 @@ export default async function Page({
               </div>
             </FadeIn>
           </div>
-          <FadeIn className="hidden lg:block min-w-60 max-w-[260px] sticky ml-4">
+          <FadeIn className="hidden lg:block min-w-60 max-w-65 sticky ml-4">
             <TOC className="sticky top-24 h-fit pl-3 border-l dark:border-neutral-800 border-neutral-200" />
           </FadeIn>
           <TOCDrawer />

@@ -52,6 +52,7 @@ type Link = {
     icon?: ReactNode;
     href: Url;
     description?: string;
+    target?: string;
   }[];
 };
 
@@ -92,7 +93,8 @@ const links: Link[] = [
       {
         label: "Careers",
         icon: <Briefcase className="size-5" />,
-        href: "/careers",
+        href: "https://in.indeed.com/cmp/Papemi-Techologies-LLP/jobs",
+        target: "_blank",
       },
       {
         label: "FAQ",
@@ -113,6 +115,8 @@ const links: Link[] = [
   },
 ];
 
+import { useSearchParams } from "next/navigation";
+
 export const raleway = Raleway({
   subsets: ["latin"],
   weight: ["700"],
@@ -121,6 +125,10 @@ export const raleway = Raleway({
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const searchParams = useSearchParams();
+  const isMinimal = searchParams.get("mode") === "minimal";
+
+  if (isMinimal) return null;
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/80 backdrop-blur px-2 sm:px-6 md:px-10">
@@ -187,6 +195,7 @@ export default function Navbar() {
                         title={c.label}
                         href={c.href}
                         icon={c.icon}
+                        target={c.target}
                       >
                         {c.description}
                       </ListItem>
@@ -235,6 +244,8 @@ export default function Navbar() {
                           <Link
                             key={c.label}
                             href={c.href}
+                            target={c.target}
+                            rel={c.target === "_blank" ? "noopener noreferrer" : undefined}
                             onClick={() => setOpen(false)}
                             className="font-medium hover:text-primary"
                           >
@@ -273,12 +284,21 @@ function ListItem({
   children,
   href,
   icon,
+  target,
   ...props
-}: React.ComponentPropsWithoutRef<"li"> & { href: Url; icon: ReactNode }) {
+}: React.ComponentPropsWithoutRef<"li"> & {
+  href: Url;
+  icon: ReactNode;
+  target?: string;
+}) {
   return (
     <li {...props}>
       <NavigationMenuLink asChild>
-        <Link href={href}>
+        <Link
+          href={href}
+          target={target}
+          rel={target === "_blank" ? "noopener noreferrer" : undefined}
+        >
           <div className="flex gap-x-2 items-center">
             <div className="flex items-center justify-center">{icon}</div>
             <div>

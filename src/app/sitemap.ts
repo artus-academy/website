@@ -1,5 +1,6 @@
 import { getAllBlogs } from "@/lib/blog";
 import { env } from "@/lib/env";
+import { examples } from "@/app/examples/data";
 import type { MetadataRoute } from "next";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
@@ -37,11 +38,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.6,
     },
     {
-      url: `${siteUrl}/careers`,
-      lastModified: new Date(),
-      priority: 0.6,
-    },
-    {
       url: `${siteUrl}/contact`,
       lastModified: new Date(),
       priority: 0.4,
@@ -51,7 +47,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: new Date(),
       priority: 0.7,
     },
+    {
+      url: `${siteUrl}/examples`,
+      lastModified: new Date(),
+      priority: 0.7,
+    },
   ];
+
+  const exampleRoutes = examples.map((example) => ({
+    url: `${siteUrl}/examples/${example.slug}`,
+    lastModified: new Date(),
+    priority: 0.6,
+  }));
 
   const blogPosts = (await getAllBlogs()).map(({ slug, metadata }) => ({
     url: `${siteUrl}/blogs/${slug}`,
@@ -59,5 +66,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }));
 
-  return [...staticRoutes, ...blogPosts];
+  return [...staticRoutes, ...exampleRoutes, ...blogPosts];
 }

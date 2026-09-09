@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<div align="center">
+  <img src="src/app/favicon.png" alt="ArtUs Academy Logo" width="120" />
+  <h1>ArtUs Academy Website</h1>
+  <p>Official web platform for ArtUs Academy - premier technology and digital training institute in Kochi, Kerala.</p>
+  <p>
+    <a href="https://artusacademy.com"><strong>🌐 Live Site: https://artusacademy.com</strong></a>
+  </p>
+</div>
 
-## Getting Started
+---
 
-First, run the development server:
+## 📌 Overview
 
+**ArtUs Academy** provides hands-on, project-based training in Full-Stack Web Development, Digital Marketing, and Video Editing. This repository contains the official website.
+
+## ⚡ Quick Start
+
+### Installation
+> Requirements Node.js 18+ and npm
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/artus-academy/website.git
+cd website
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Running Development Server
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build
+```bash
+npm run build
+npm run start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🧪 Interactive Examples (`/examples`)
 
-To learn more about Next.js, take a look at the following resources:
+The site features an interactive React Hooks playground accessible at [/examples](https://artusacademy.com/examples) (e.g. `/examples/use-state-counter`).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### How to View the Source Code for an Example:
+- **In the Web UI**: On any example page, click the **"View code"** button in the floating bottom toolbar. This slides out a side drawer showing the complete, syntax-highlighted source code with line numbers and a 1-click copy button.
+- **In the Repository**: Example implementation files are stored under `src/examples/<example_name>/example.tsx`:
+  ```
+  src/examples/
+  ├── 01-use-state-counter/
+  │   ├── example.tsx     # Source code shown in the drawer
+  │   ├── container.tsx   # Interactive demo wrapper
+  │   └── example.module.css
+  ├── 02-use-effect-dependency/
+  └── 03-use-effect-timer/
+  ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔗 Live Links
+- **Website**: [https://artusacademy.com](https://artusacademy.com)
+- **Interactive Playground**: [https://artusacademy.com/examples](https://artusacademy.com/examples)

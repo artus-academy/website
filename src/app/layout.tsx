@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { Geist } from "next/font/google";
+import { Geist, JetBrains_Mono } from "next/font/google";
 import Footer from "@/components/Footer";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
@@ -11,10 +11,19 @@ import SiteLoader from "@/components/SiteLoader";
 import { StructuredData } from "@/components/StructuredData";
 import { organizationSchema } from "@/data/schema/organisation";
 import { localBusinessSchema } from "@/data/schema/localBusiness";
-import { ajeenaPersonSchema, nikhilPersonSchema, sidhiquePersonSchema } from "@/data/schema/mentors";
+import {
+  ajeenaPersonSchema,
+  nikhilPersonSchema,
+  sidhiquePersonSchema,
+} from "@/data/schema/mentors";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
+  subsets: ["latin"],
+});
+
+const jetBrainsMono = JetBrains_Mono({
+  variable: "--font-jetbrains-mono",
   subsets: ["latin"],
 });
 
@@ -75,14 +84,16 @@ export const viewport: Viewport = {
   ],
 };
 
+import { Suspense } from "react";
+
 export default function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${geistSans.className}`}>
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
+      <body className={`${geistSans.className} ${jetBrainsMono.variable}`}>
         <Analytics />
         <ThemeProvider
           attribute="class"
@@ -91,10 +102,14 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <SiteLoader />
-          <Toaster richColors />
-          <Navbar />
-          <main className="min-h-screen">{children}</main>
-          <Footer />
+          <Toaster position="top-center" richColors />
+          <Suspense fallback={null}>
+            <Navbar />
+          </Suspense>
+          <main>{children}</main>
+          <Suspense fallback={null}>
+            <Footer />
+          </Suspense>
         </ThemeProvider>
         <StructuredData data={organizationSchema} />
         <StructuredData data={localBusinessSchema} />

@@ -18,7 +18,7 @@ export default function SiteLoader() {
         "fixed inset-0 z-999 flex items-center justify-center bg-background transition-opacity duration-500",
         loading
           ? "opacity-100 pointer-events-auto"
-          : "opacity-0 pointer-events-none"
+          : "opacity-0 pointer-events-none",
       )}
     >
       <div className="animate-pulse text-xl font-semibold text-primary tracking-wide">
@@ -28,6 +28,7 @@ export default function SiteLoader() {
           height={240}
           width={240}
           className="rounded-xl object-contain dark:invert-100 dark:saturate-0 size-48"
+          loading="eager"
         />
       </div>
     </div>

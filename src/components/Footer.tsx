@@ -111,6 +111,8 @@ const itemVariants: Variants = {
   },
 };
 
+import { useSearchParams } from "next/navigation";
+
 export const raleway = Raleway({
   subsets: ["latin"],
   weight: ["400", "700"],
@@ -118,6 +120,10 @@ export const raleway = Raleway({
 });
 
 export default function Footer() {
+  const searchParams = useSearchParams();
+  const isMinimal = searchParams.get("mode") === "minimal";
+
+  if (isMinimal) return null;
   return (
     <motion.footer
       className="border-t bg-background"

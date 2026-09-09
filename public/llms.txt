@@ -21,6 +21,7 @@
 - [About Us](https://artusacademy.com/about): Mission, vision, and team story.
 - [All Courses](https://artusacademy.com/courses): Course listings and options.
 - [Blogs](https://artusacademy.com/blogs): Technical and marketing articles.
-- [Careers](https://artusacademy.com/careers): Job opportunities at ArtUs Academy.
+- [Interactive React Examples](https://artusacademy.com/examples): Hands-on React code examples, hooks, state management, and side effects.
+- [Careers](https://in.indeed.com/cmp/Papemi-Techologies-LLP/jobs): Job opportunities at Papemi Technologies / ArtUs Academy on Indeed.
 - [Contact Us](https://artusacademy.com/contact): Inquiries and support details.
 - [Full LLM Index](/llms-full.txt): Detailed syllabus, mentors, and FAQs for LLMs.

@@ -6,6 +6,15 @@ const nextConfig: NextConfig = {
   experimental: {
     mdxRs: true,
   },
+  async redirects() {
+    return [
+      {
+        source: "/careers",
+        destination: "https://in.indeed.com/cmp/Papemi-Techologies-LLP/jobs",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 const withMDX = createMDX({
