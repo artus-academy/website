@@ -154,7 +154,7 @@ html {
 
 /* Syntax Highlighting */
 .code-block-wrapper {
-  @apply relative my-6 overflow-hidden rounded-xl border border-border;
+  @apply relative mb-6 overflow-hidden rounded-xl border border-border;
 }
 
 .code-block-wrapper pre,
@@ -219,4 +219,14 @@ html {
 /* Responsive images in blog */
 .prose img {
   @apply max-w-full h-auto rounded-lg;
+}
+
+.prose blockquote {
+  @apply font-normal text-foreground/90 bg-muted/80 py-0.5 border-l-primary rounded-md pr-1;
+}
+.prose a {
+  @apply transition-colors;
+}
+.prose a:hover {
+  @apply text-primary;
 }

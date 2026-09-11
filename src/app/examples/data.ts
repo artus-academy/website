@@ -27,6 +27,7 @@ export const examples: Example[] = [
     title: "useEffect Dependency",
     description:
       "Demonstrating how dependency arrays control useEffect execution.",
+    blogUrl: "/blogs/react-use-effect",
     youtubeUrl: "https://www.youtube.com/shorts/mfOmPJ1fg_E",
     Icon: Link,
   },
@@ -36,6 +37,7 @@ export const examples: Example[] = [
     title: "useEffect Timer",
     description:
       "Timer component demonstrating interval setup and cleanup with useEffect.",
+    blogUrl: "/blogs/react-use-effect",
     Icon: Clock,
   },
 ];

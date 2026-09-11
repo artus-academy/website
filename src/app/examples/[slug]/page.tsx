@@ -115,6 +115,7 @@ export default async function ExamplePage({ params, searchParams }: Props) {
       <ExampleCodeWrapper
         title={example.title}
         code={code}
+        path={example.path}
         blogUrl={example.blogUrl}
         youtubeUrl={example.youtubeUrl}
         isMinimal={isMinimal}

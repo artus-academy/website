@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
 import { useState, useEffect } from "react";
 
-export default function TimerUseEffect() {
+export default function DependencyUseEffect() {
   const [numA, setNumA] = useState(1);
   const [numB, setNumB] = useState(1);
 

@@ -20,11 +20,12 @@ import {
   Share2,
   BookOpen,
   Terminal,
-  FileText,
+  ScrollText,
 } from "lucide-react";
 import { examples } from "@/app/examples/data";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 const socials = [
   {
@@ -317,14 +318,14 @@ export default function ProfileContent() {
                     )}
                   </div>
 
-                  {/* Dual Action Link Buttons */}
-                  <div className="pt-2 grid grid-cols-2 gap-2 border-t border-border/50">
-                    {/* Link 1: Direct Example */}
+                  {/* Action Link Buttons */}
+                  <div className="pt-3 space-y-2 border-t border-border/50">
+                    {/* Main Action: Try Example */}
                     <Button
                       asChild
                       size="sm"
                       variant="default"
-                      className="w-full rounded-xl text-xs gap-1.5"
+                      className="w-full rounded-xl text-xs gap-1.5 font-medium shadow-xs"
                     >
                       <Link href={exampleTargetUrl}>
                         <Terminal className="size-3.5" />
@@ -332,22 +333,41 @@ export default function ProfileContent() {
                       </Link>
                     </Button>
 
-                    {/* Link 2: Blog Article */}
-                    <Button
-                      asChild
-                      size="sm"
-                      variant="outline"
-                      className="w-full rounded-xl text-xs gap-1.5 hover:bg-primary/5 hover:text-primary"
-                    >
-                      <Link
-                        rel="noopener noreferrer"
-                        target="_blank"
-                        href={githubUrl}
+                    {/* Secondary Actions: Read Blog & GitHub Code */}
+                    <div className="grid grid-cols-2 gap-2">
+                      {ex.blogUrl && (
+                        <Button
+                          asChild
+                          size="sm"
+                          variant="outline"
+                          className="w-full rounded-xl text-xs gap-1.5 hover:bg-primary/5 hover:text-primary transition-colors"
+                        >
+                          <Link href={ex.blogUrl}>
+                            <ScrollText className="size-3.5" />
+                            <span>Read Blog</span>
+                          </Link>
+                        </Button>
+                      )}
+
+                      <Button
+                        asChild
+                        size="sm"
+                        variant="outline"
+                        className={cn(
+                          "w-full rounded-xl text-xs gap-1.5 hover:bg-primary/5 hover:text-primary transition-colors",
+                          !ex.blogUrl && "col-span-2",
+                        )}
                       >
-                        <Github className="size-3.5" />
-                        <span>Github code</span>
-                      </Link>
-                    </Button>
+                        <Link
+                          rel="noopener noreferrer"
+                          target="_blank"
+                          href={githubUrl}
+                        >
+                          <Github className="size-3.5" />
+                          <span>GitHub code</span>
+                        </Link>
+                      </Button>
+                    </div>
                   </div>
                 </motion.div>
               );

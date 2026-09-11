@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Code, ExternalLink, Youtube } from "lucide-react";
+import { Code, Github, ScrollText, Youtube } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
@@ -19,6 +19,7 @@ import Link from "next/link";
 interface ExampleCodeWrapperProps {
   title: string;
   code: string;
+  path: string;
   blogUrl?: string;
   youtubeUrl?: string;
   isMinimal?: boolean;
@@ -30,6 +31,7 @@ export function ExampleCodeWrapper({
   code,
   blogUrl,
   youtubeUrl,
+  path,
   isMinimal,
   children,
 }: ExampleCodeWrapperProps) {
@@ -89,8 +91,8 @@ export function ExampleCodeWrapper({
                   className="cursor-pointer gap-1 md:gap-2 rounded-full px-1 md:px-4 text-xs font-semibold text-muted-foreground hover:bg-muted hover:text-foreground"
                 >
                   <Link href={blogUrl}>
-                    <ExternalLink className="h-3.5 w-3.5" />
-                    <span>View blog</span>
+                    <ScrollText className="h-3.5 w-3.5" />
+                    <span>Read blog</span>
                   </Link>
                 </Button>
               )}
@@ -145,7 +147,15 @@ export function ExampleCodeWrapper({
                   </span>
                 </SheetTitle>
               </SheetHeader>
-              <div className="code-block-wrapper group relative my-0 flex-1 overflow-hidden border border-border/60">
+              <Link
+                href={`https://github.com/artus-academy/website/blob/master/src/examples/${path}/example.tsx`}
+                rel="noreferrer noopener"
+                target="_blank"
+                className="flex gap-1 text-muted-foreground text-sm py-3 underline transition-colors hover:text-primary"
+              >
+                View on code on <Github className="size-4" /> Github
+              </Link>
+              <div className="code-block-wrapper group relative my-0 pt-0 flex-1 overflow-hidden border border-border/60">
                 <div className="absolute right-3 top-3 flex items-center gap-2 z-20">
                   <CopyButton code={code} />
                   <span className="text-[10px] font-mono text-muted-foreground uppercase bg-muted/50 px-2 py-1 rounded">
