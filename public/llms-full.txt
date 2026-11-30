@@ -25,23 +25,23 @@ We train students through hands-on projects, personalized career development, an
 - **Outcomes**: Confidently build, test, and deploy production-ready full-stack applications.
 
 #### Month-by-Month Syllabus:
-- **Month 1: Web Foundations & Version Control**
-  - Topics: How the Internet works, HTTP/HTTPS, DevTools, Semantic HTML, CSS layouts (Flexbox & Grid), Responsive Web Design, Linux basics, Git & GitHub.
+- **Month 1: Web Foundations, Git & Coding with AI**
+  - Topics: How the Internet works, HTTP/HTTPS, DevTools, Semantic HTML, CSS layouts (Flexbox & Grid), Responsive Web Design, Linux basics, Git & GitHub, Intro to AI Coding Assistants (prompting & reading code).
   - Projects: Personal Portfolio Webpage, Responsive Business Landing Page.
 - **Month 2: JavaScript & UI Development**
-  - Topics: JS Syntax, scope, events, DOM Manipulation, Browser APIs, ES6+ features, Async/Await, Fetch API, JSON, LocalStorage, Form handling.
+  - Topics: JS Syntax, scope, events, DOM Manipulation, Browser APIs, ES6+ features, Async/Await, Fetch API, JSON, LocalStorage, Form handling, AI-assisted debugging & edge-case testing.
   - Projects: Weather App, Interactive Blog UI, JS-based Games.
 - **Month 3: React & UI Frameworks**
-  - Topics: React Components, props, state, Hooks, Context API, Next.js routing, Tailwind CSS, shadcn/ui, API integration, and error handling.
+  - Topics: React Components, props, state, Hooks, Context API, Next.js routing, Tailwind CSS, shadcn/ui, API integration, error handling, rapid UI prototyping with AI.
   - Projects: Professional Dashboard, E-Commerce Frontend, Social Feed App.
 - **Month 4: Java, OOP & Databases**
-  - Topics: Java syntax, Object-Oriented Programming (OOP) concepts, Collections, Exception Handling, Streams, MySQL Database Design, JDBC, DAO patterns.
+  - Topics: Java syntax, Object-Oriented Programming (OOP) concepts, Collections, Exception Handling, Streams, MySQL Database Design, JDBC, DAO patterns, using AI for SQL query design, schema modeling & unit tests.
   - Projects: CLI Employee Manager, Library Records Management System.
 - **Month 5: Spring Boot & Backend REST APIs**
-  - Topics: Spring Boot REST API Design, Dependency Injection, Beans, DTOs, Service Layer & Repositories, JWT Authentication, API Testing with Postman.
+  - Topics: Spring Boot REST API Design, Dependency Injection, Beans, DTOs, Service Layer & Repositories, JWT Authentication, API Testing with Postman, AI-assisted API scaffolding & security/code quality reviews.
   - Projects: Secure User Authentication API, Task Manager Backend, Blog REST Service.
 - **Month 6: Full-Stack Integration, Cloud Deployment & Placement Prep**
-  - Topics: Integrating React Frontend with Spring Boot Backend, Git branching workflow, code reviews, deploying full-stack apps to cloud platforms, resume building, mock interviews.
+  - Topics: Integrating React Frontend with Spring Boot Backend, Git branching workflow, AI-assisted code reviews, spec-driven development with AI agents, deploying full-stack apps to cloud platforms, resume building, AI-era mock interviews.
   - Projects: Full-Stack Team Project presented at Demo Day.
 
 ---
